@@ -43,7 +43,7 @@ Short-term momentum (30- and 90-day changes in web traffic and headcount) matter
 ## Quickstart
 
 ```bash
-git clone https://github.com/<you>/startup-sourcing-pipeline && cd startup-sourcing-pipeline
+git clone https://github.com/charles-ding/startup-sourcing-pipeline && cd startup-sourcing-pipeline
 pip install -r requirements.txt
 export PYTHONPATH=src
 
