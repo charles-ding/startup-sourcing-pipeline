@@ -1,0 +1,14 @@
+# Example investment thesis. Edit this to point the research agent at a different strategy.
+name: Example Early-Stage B2B Fund
+sectors:
+  - enterprise software
+  - fintech
+  - data infrastructure
+  - cybersecurity
+  - supply chain & logistics
+  - healthtech
+criteria:
+  - B2B business model with recurring revenue
+  - Addressable market above $1B
+  - Differentiated product with measurable value versus incumbents
+  - Clear opportunity for AI to strengthen the product or its moat

@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+checkpoint*/
+data/universe.csv
+ranked.csv
+verdicts.json
+*.xlsx
